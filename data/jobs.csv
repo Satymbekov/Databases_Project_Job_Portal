@@ -1,0 +1,9 @@
+company,title,salary_min,salary_max,days_open,skills
+TechNova,QA Engineer,35000,55000,40,SQL;Git
+TechNova,DevOps Engineer,90000,140000,50,Docker;Git
+DataSoft,Python Developer,70000,110000,35,Python;SQL;Git
+DataSoft,BI Analyst,55000,85000,60,SQL;Python
+DataSoft,Java Developer,75000,115000,25,Java;SQL
+FinLine,Support Specialist,25000,40000,30,SQL
+FinLine,Fullstack Developer,85000,125000,55,JavaScript;PostgreSQL;Git
+FinLine,Data Engineer,95000,135000,70,Python;PostgreSQL;Docker
